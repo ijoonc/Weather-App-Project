@@ -10,6 +10,8 @@ It started from a Next.js starter template.
 
 You need Node.js and npm.
 
+Before starting or building the app, create `.env.local` in the project root with `NEXT_PUBLIC_OPENWEATHER_API_KEY=your_key_here`. Replace `your_key_here` with your own OpenWeatherMap API key. Anyone using the app can see that key.
+
 ```
 npm install
 npm run dev
