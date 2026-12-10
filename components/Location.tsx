@@ -21,7 +21,7 @@ export default function location(props: {location: string}) {
         axios.get("https://api.openweathermap.org/data/2.5/weather", {
             params: {
                 q: props.location,
-                appid: "899b21a1370faf3a03ccc4af58346d72",
+                appid: process.env.NEXT_PUBLIC_OPENWEATHER_API_KEY,
             }
         }).then(res => {
             setWeather(res.data);
