@@ -1,15 +1,20 @@
-# Weather App NextJS Template
+# Weather App
 
-To use this template, first make sure you have Node installed and then run the following line in your terminal:
+A small weather web app from 2023, built with Next.js, React, TypeScript and Tailwind CSS.
+
+Enter a location and click **Add**. Repeat to add another location.
+
+It started from a Next.js starter template.
+
+## Run locally
+
+You need Node.js and npm.
 
 ```
-npx create-next-app -e https://github.com/webdevformakers/webdevformakers-basic-template
-```
-
-Afterwards, download and transfer files to an IDE (preferably Visual Studio) and run:
-
-``` 
+npm install
 npm run dev
 ```
 
-This should provide a localhost url that displays the WeatherApp!
+Then open the localhost address that `npm run dev` prints.
+
+Other scripts: `npm run build`, `npm run start`, `npm run lint`.
